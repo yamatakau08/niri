@@ -272,6 +272,8 @@ layout {
 // which may be more convenient to use.
 // See the binds section below for more spawn examples.
 
+spawn-at-startup "systemctl" "--user" "restart" "xdg-desktop-portal-gtk" "xdg-desktop-portal"
+
 // This line starts waybar, a commonly used bar for Wayland compositors.
 spawn-at-startup "waybar"
 
